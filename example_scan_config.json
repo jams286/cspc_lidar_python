@@ -1,0 +1,16 @@
+{
+    "scans": [
+        {
+            "file": "scan_position_1.csv",
+            "x": 0.0,
+            "y": 0.0,
+            "heading_deg": 0.0
+        },
+        {
+            "file": "scan_position_2.csv",
+            "x": 2.0,
+            "y": 0.0,
+            "heading_deg": 0.0
+        }
+    ]
+}
